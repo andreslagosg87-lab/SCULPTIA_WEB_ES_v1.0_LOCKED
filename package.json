@@ -1,0 +1,10 @@
+{
+  "name": "sculptia-web-es-v1-locked",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "deploy": "npx vercel --prod"
+  }
+}

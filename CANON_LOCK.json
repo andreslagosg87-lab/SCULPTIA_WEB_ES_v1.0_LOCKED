@@ -1,0 +1,13 @@
+{
+  "artifact": "SCULPTIA_WEB_ES_v1.0_LOCKED",
+  "version": "1.0",
+  "language": "es-CL",
+  "status": "LOCKED",
+  "canon_reference": "CANON_REFERENCE_ES_v1.0.png",
+  "hash_algorithm": "SHA-256",
+  "root_hash": "26d3389e1bb53f6ccb350e060f98432915fc04b6c52352d4fe17c1f21b63e1af",
+  "root_hash_scope": "SHA256SUMS.txt",
+  "production_target": "Vercel",
+  "contact_endpoint": "/api/intake",
+  "locked_at": "2026-07-07"
+}
